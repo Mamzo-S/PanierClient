@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: #f4f6f9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mamzo.panierclient.Controller.LignePanierController">
+
+   <children>
+
+      <!-- Card Container -->
+      <VBox alignment="CENTER" layoutX="200" layoutY="120" prefWidth="300" spacing="20" style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2),10,0,0,5);">
+
+         <!-- Title -->
+         <Label style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Ajouter Ligne Panier" />
+         <ComboBox fx:id="cmbPanier" prefHeight="26.0" prefWidth="267.0" promptText="choisir panier" />
+         <ComboBox fx:id="cmbProd" layoutX="85.0" layoutY="91.0" prefHeight="26.0" prefWidth="300.0" promptText="choisir produit" />
+
+         <!-- Input -->
+         <TextField fx:id="qte" prefWidth="250" promptText="Entrer la quantite" style="-fx-background-radius: 8; -fx-border-radius: 8;" />
+
+         <!-- Button -->
+         <Button onAction="#addLP" prefWidth="200" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10;" text="Ajouter" />
+
+      </VBox>
+
+   </children>
+</AnchorPane>

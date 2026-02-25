@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="500.0" prefWidth="800.0" style="-fx-background-color: #f4f6f9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mamzo.panierclient.Controller.ProduitController">
+
+   <!-- ===== HEADER ===== -->
+   <top>
+      <HBox alignment="CENTER" prefHeight="60" style="-fx-background-color: #1e88e5;">
+
+         <Label style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;" text="Liste des Produits" />
+      </HBox>
+   </top>
+
+   <!-- ===== CENTER CONTENT ===== -->
+   <center>
+      <VBox alignment="CENTER" spacing="20" style="-fx-padding: 20;">
+
+         <TableView fx:id="tableProduit" prefHeight="350" prefWidth="700" style="-fx-background-radius: 10;">
+
+            <columns>
+
+               <TableColumn fx:id="colId" prefWidth="80.0" text="ID" />
+
+               <TableColumn fx:id="colLibelle" prefWidth="220.0" text="Libelle" />
+
+               <TableColumn fx:id="colQuantite" prefWidth="120.0" text="Quantité" />
+
+               <TableColumn fx:id="colPrix" prefWidth="120.0" text="Prix" />
+
+               <TableColumn fx:id="colDatePrev" prefWidth="160.0" text="Date prevention" />
+
+            </columns>
+
+         </TableView>
+         <Button mnemonicParsing="false" style="-fx-background-color: red;" text="Supprimer"
+            onAction="#deleteProduit">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+
+      </VBox>
+   </center>
+
+</BorderPane>
